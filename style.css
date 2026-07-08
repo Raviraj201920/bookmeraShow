@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* HEADER */
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+    background-color: white;
+}
+
+.left-nav{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 75%;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.logo img{
+    border-radius: 50%;
+}
+
+.search-box{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.search-box input{
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-box input::placeholder{
+    color: #777;
+}
+
+.right-nav ul{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.right-nav button{
+    background-color: #f84464;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* SUB NAVBAR */
+
+.sub-navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: white;
+}
+
+.left-link,
+.right-link{
+    display: flex;
+    gap: 20px;
+}
+
+.sub-navbar a{
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+/* HR */
+
+hr{
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* HERO */
+
+.hero{
+    padding: 20px 40px;
+}
+
+.poster img{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* MOVIE SECTION */
+
+.movie-card{
+    padding: 20px 40px;
+}
+
+.movie-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.movie-header h1{
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.movie-header p{
+    color: #f84464;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.movies{
+    display: flex;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+.movie{
+    width: 250px;
+}
+
+.movie img{
+    width: 250px;
+    height: auto;          /* image cut nahi hogi */
+    display: block;
+    border-radius: 10px 10px 0 0;
+}
+
+.movie-rating{
+    background-color: #1f2533;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 0 0 10px 10px;
+}
+
+.movie h3{
+    margin-top: 12px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.genre{
+    color: #666;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* BOTTOM BANNER */
+
+.ad{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.ad img{
+    width: 96%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* LIVE EVENTS */
+
+.live-events{
+    padding: 40px;
+}
+
+.live-events h2{
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.event-container{
+    display: flex;
+    gap: 20px;
+}
+
+.event-card img{
+    width: 280px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #333;
+    color: white;
+    margin-top: 50px;
+}
+
+.footer-top{
+    text-align: center;
+    padding: 30px;
+    border-bottom: 1px solid #555;
+}
+
+.footer-links{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+}
+
+.footer-links h3{
+    margin-bottom: 10px;
+}
+
+.footer-links p{
+    margin-bottom: 8px;
+    color: #ccc;
+}
+
+.copyright{
+    text-align: center;
+    padding: 15px;
+    background-color: #222;
+}
